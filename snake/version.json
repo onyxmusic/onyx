@@ -1,0 +1,20 @@
+{
+  "latest_version": "1.0.0",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.onyx.snake",
+  "announcement": {
+    "active": false,
+    "title": {
+      "en": "New season!",
+      "tr": "Yeni sezon!"
+    },
+    "message": {
+      "en": "New heads and patterns are in the wardrobe. Update now!",
+      "tr": "Dolapta yeni kafalar ve desenler var. Hemen güncelle!"
+    },
+    "button": {
+      "en": "Open Play Store",
+      "tr": "Play Store'u aç"
+    },
+    "url": "https://play.google.com/store/apps/details?id=com.onyx.snake"
+  }
+}
